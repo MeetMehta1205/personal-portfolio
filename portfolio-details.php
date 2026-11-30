@@ -102,8 +102,8 @@ include __DIR__ . '/includes/header.php';
               <ul>
                 <li><strong>Category</strong>: <?= $e($category_labels[$p['category']] ?? ucfirst($p['category'])) ?></li>
                 <?php if ($p['client']): ?><li><strong>Client</strong>: <?= $e($p['client']) ?></li><?php endif; ?>
-                <?php if ($p['role']): ?><li><strong>My role</strong>: <?= $e($p['role']) ?></li><?php endif; ?>
-                <?php if ($p['date']): ?><li><strong>Project date</strong>: <?= $e($p['date']) ?></li><?php endif; ?>
+                <?php if ($p['role']): ?><li><strong>My Role</strong>: <?= $e($p['role']) ?></li><?php endif; ?>
+                <?php if ($p['date']): ?><li><strong>Project Date</strong>: <?= $e($p['date']) ?></li><?php endif; ?>
                 <?php if ($p['tech']): ?><li><strong>Technologies</strong>: <?= $e(implode(', ', $p['tech'])) ?></li><?php endif; ?>
                 <?php if ($p['url']): ?>
                 <li><strong>Project URL</strong>: <a href="<?= $e($p['url']) ?>" target="_blank" rel="noopener"><?= $e(preg_replace('#^https?://(www\.)?#', '', rtrim($p['url'], '/'))) ?></a></li>
@@ -129,11 +129,11 @@ include __DIR__ . '/includes/header.php';
               </ul>
               <?php endif; ?>
             </div>
+          </div>
 
-            <!-- <div class="d-flex justify-content-between mt-4" data-aos="fade-up" data-aos-delay="400">
-              <a href="portfolio-details.php?project=<?= $e($prev) ?>"><i class="bi bi-arrow-left"></i> <?= $e($projects[$prev]['title']) ?></a>
-              <a href="portfolio-details.php?project=<?= $e($next) ?>"><?= $e($projects[$next]['title']) ?> <i class="bi bi-arrow-right"></i></a>
-            </div> -->
+          <div class="d-flex justify-content-between mt-4" data-aos="fade-up" data-aos-delay="400">
+            <a href="portfolio-details.php?project=<?= $e($prev) ?>"><i class="bi bi-arrow-left"></i> <?= $e($projects[$prev]['title']) ?></a>
+            <a href="portfolio-details.php?project=<?= $e($next) ?>"><?= $e($projects[$next]['title']) ?> <i class="bi bi-arrow-right"></i></a>
           </div>
 
         </div>

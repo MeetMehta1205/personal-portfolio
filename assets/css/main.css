@@ -1184,14 +1184,15 @@ section,
 }
 
 .portfolio-details .portfolio-description h2 {
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 700;
+  color: var(--default-color);
   margin-bottom: 20px;
 }
 
 .portfolio-details .portfolio-description p {
   padding: 0;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: var(--default-color);
 }
 
 /*--------------------------------------------------------------
