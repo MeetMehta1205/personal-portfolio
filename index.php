@@ -231,53 +231,8 @@ include __DIR__ . '/includes/header.php';
 
     </section><!-- /Resume Section -->
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p>A selection of projects showcasing my experience in WordPress development, frontend design, and creating responsive, user-focused digital solutions. Each project reflects my attention to detail, problem-solving approach, and commitment to quality.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-technology">Technology</li>
-            <li data-filter=".filter-business">Business</li>
-            <li data-filter=".filter-education">Education</li>
-          </ul><!-- End Portfolio Filters -->
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-            <?php foreach ($projects as $slug => $p):
-              $label = ucfirst($p['category']); ?>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-<?= htmlspecialchars($p['category']) ?>">
-              <div class="portfolio-content h-100">
-                <img src="<?= htmlspecialchars($p['thumb']) ?>" class="img-fluid" alt="<?= htmlspecialchars($p['title']) ?> Mockup">
-                <div class="portfolio-info">
-                  <h4><?= htmlspecialchars($label) ?></h4>
-                  <p><?= htmlspecialchars($p['title']) ?></p>
-                  <a href="<?= htmlspecialchars($p['thumb']) ?>" title="<?= htmlspecialchars($label) ?>" data-gallery="portfolio-gallery-<?= htmlspecialchars($p['category']) ?>" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.php?project=<?= urlencode($slug) ?>" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-            <?php endforeach; ?>
-
-          </div><!-- End Portfolio Container -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Portfolio Section -->
-
     <!-- Key Contributions Section -->
-    <section id="key-contributions" class="key-contributions section">
+    <section id="key-contributions" class="key-contributions section light-background">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
@@ -350,7 +305,7 @@ include __DIR__ . '/includes/header.php';
     </section><!-- /Key Contributions Section -->
 
     <!-- Contact Section -->
-    <section id="contact" class="contact section light-background">
+    <section id="contact" class="contact section">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">

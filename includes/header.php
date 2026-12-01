@@ -10,7 +10,6 @@ $nav = [
   'about'             => ['bi-person',             'About'],
   'skills'            => ['bi-code-slash',         'Skills'],
   'resume'            => ['bi-file-earmark-text',  'Resume'],
-  'portfolio'         => ['bi-images',             'Portfolio'],
   'key-contributions' => ['bi-patch-check',        'Key Contributions'],
   'contact'           => ['bi-chat-dots',          'Contact'],
 ];
