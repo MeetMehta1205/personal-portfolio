@@ -1,5 +1,4 @@
 <?php
-$projects   = require __DIR__ . '/data/projects.php';
 $page_title = 'Meet Mehta - Portfolio';
 $body_class = 'front-page';
 $is_home    = true;
