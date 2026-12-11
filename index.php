@@ -42,14 +42,12 @@ include __DIR__ . '/includes/header.php';
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>12 May 2000</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 70463 67782</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Ahmedabad, India</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>26</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.E. in Information Technology</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>meetmehta664@gmail.com</span></li>
                 </ul>
